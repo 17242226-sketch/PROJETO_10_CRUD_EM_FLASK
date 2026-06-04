@@ -1,0 +1,20 @@
+# Ambientes virtuais (Virtual Environments)
+.venv/
+venv/
+env/
+ENV/
+
+# Caches do Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Configurações de editores de código (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
